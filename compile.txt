@@ -1,0 +1,17 @@
+gcc `
+    -std=c17 `
+    -pedantic-errors `
+    -Wall `
+    -Wextra `
+    -Werror `
+    -Wconversion `
+    -Wsign-conversion `
+    -Wshadow `
+    -Wstrict-prototypes `
+    -Wmissing-prototypes `
+    -Wformat=2 `
+    -Wundef `
+    -Wvla `
+    -O2 `
+    operating-system-generator7.c `
+    -o operating-system-generator7.exe
